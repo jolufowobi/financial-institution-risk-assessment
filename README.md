@@ -1,8 +1,8 @@
 # 🏦 Financial Institution: Risk Assessment Framework
 
-A complete risk management framework for a community bank: a policy, a procedure, a validated 37-risk register, reusable templates and a Board briefing. The bank had been rating risk on gut feel, department by department. This project gave everyone the same rulebook.
+A complete risk management framework for a regulated financial institution: a policy, a procedure, a validated 37-risk register, reusable templates and a Board briefing. The bank had been rating risk on gut feel, department by department. This project gave everyone the same rulebook.
 
-> **Note:** This project is based on a real client engagement delivered through Amdari. The organisation, people and identifying details have been changed to protect client confidentiality, so names, dates and approval records are illustrative.
+> **Note:** This project is based on a real client engagement delivered. The organisation, people and identifying details have been changed to protect client confidentiality, so names, dates and approval records are illustrative.
 
 ---
 
@@ -26,7 +26,7 @@ A complete risk management framework for a community bank: a policy, a procedure
 
 ## 🎯 The Scenario
 
-The client is a US community bank with over $400 million in assets, about 120 staff and five locations. Its risk practices didn't grow with the bank, and six incidents made that obvious:
+The client is a regulated retail bank with several locations. Its risk practices didn't keep pace with the business, and six incidents made that obvious:
 
 | # | Incident | What happened |
 |---|---|---|
@@ -47,7 +47,7 @@ The project moved from understanding the problem to handing over a framework the
 
 | Stage | What I did | Output |
 |---|---|---|
-| Discover | Analysed the six incidents and researched US community bank requirements | Project Charter, Incident Analysis |
+| Discover | Analysed the six incidents and researched the bank's regulatory requirements | Project Charter, Incident Analysis |
 | Design | Built the rating method: likelihood and impact scales, matrix, priority bands, acceptance and treatment rules | Risk Management Policy |
 | Identify | Worked through risks with six departments | Interview Findings: 32 risks, 20 of them new |
 | Assess | Built, scored and validated the register | Risk Register v1 (29 risks), then v2 (37 risks) |
